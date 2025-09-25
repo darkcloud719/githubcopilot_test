@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文化大學</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header>
+        <img src="assets/logo.png" alt="文化大學 Logo" class="logo">
+        <nav>
+            <ul>
+                <li><a href="#home">首頁</a></li>
+                <li><a href="#departments">系所/學程</a></li>
+                <li><a href="#faculty">師資/教職員</a></li>
+                <li><a href="#admissions">招生</a></li>
+                <li><a href="#news">最新消息與活動</a></li>
+                <li><a href="#campus">校園資訊</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="home" class="section">
+            <h1>歡迎來到文化大學</h1>
+            <p>本校致力於培育優秀人才，推動學術研究與社會服務。</p>
+        </section>
+        <section id="departments" class="section">
+            <h2>系所/學程</h2>
+            <div class="card-list" id="departments-list">
+                <!-- 系所卡片由 JS 動態生成 -->
+            </div>
+        </section>
+        <section id="faculty" class="section">
+            <h2>師資/教職員</h2>
+            <div class="card-list" id="faculty-list">
+                <!-- 師資卡片由 JS 動態生成 -->
+            </div>
+        </section>
+        <section id="admissions" class="section">
+            <h2>招生資訊</h2>
+            <ul>
+                <li>申請方式：線上申請或郵寄資料</li>
+                <li>入學要求：高中畢業或同等學歷</li>
+                <li>截止日期：2025年10月31日</li>
+            </ul>
+        </section>
+        <section id="news" class="section">
+            <h2>最新消息與活動</h2>
+            <div class="card-list" id="news-list">
+                <!-- 新聞卡片由 JS 動態生成 -->
+            </div>
+        </section>
+        <section id="campus" class="section">
+            <h2>校園資訊</h2>
+            <img src="assets/campus-map.png" alt="校園地圖" class="campus-map">
+            <ul>
+                <li>設施：圖書館、運動中心、學生餐廳等</li>
+                <li>聯絡資訊：電話 (02) 2861-0511，信箱 info@pccu.edu.tw</li>
+            </ul>
+        </section>
+    </main>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+    <script src="assets/script.js"></script>
+</body>
+</html>
